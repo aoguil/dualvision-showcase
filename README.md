@@ -2,7 +2,7 @@
 
 Metric, personalized 3D head modeling and 6-DoF head/neck tracking on a Rockchip **RV1126B** edge SoC, built for **eye-safe aiming** in light-based treatment devices.
 
-> This is a public showcase. The implementation source is private; this repository documents the architecture and measured results.
+> The implementation is public at **[aoguil/dualvisionmodel](https://github.com/aoguil/dualvisionmodel)**. This repository keeps a concise overview of the architecture and measured results.
 
 ## What it does
 
@@ -50,7 +50,7 @@ Python 3.11 (`uv`), OpenCV, MediaPipe Tasks, Open3D, NumPy/SciPy · C99 · Rockc
 
 ## Status
 
-Active development (2026). Source code is private; this showcase is shared for evaluation.
+Active development (2026). Source code: [aoguil/dualvisionmodel](https://github.com/aoguil/dualvisionmodel).
 
 ## License
 
